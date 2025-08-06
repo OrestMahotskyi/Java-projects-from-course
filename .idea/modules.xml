@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/AlgoritmizationTast1/AlgoritmizationTast1.iml" filepath="$PROJECT_DIR$/AlgoritmizationTast1/AlgoritmizationTast1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Algotester/Algotester.iml" filepath="$PROJECT_DIR$/Algotester/Algotester.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ArrayPrac/ArrayPrac.iml" filepath="$PROJECT_DIR$/ArrayPrac/ArrayPrac.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AssignmentOperators/AssignmentOperators.iml" filepath="$PROJECT_DIR$/AssignmentOperators/AssignmentOperators.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AtributesAndMetods/AtributesAndMetods.iml" filepath="$PROJECT_DIR$/AtributesAndMetods/AtributesAndMetods.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BasicCalcGPT/BasicCalcGPT.iml" filepath="$PROJECT_DIR$/BasicCalcGPT/BasicCalcGPT.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BasicOperationInArr/BasicOperationInArr.iml" filepath="$PROJECT_DIR$/BasicOperationInArr/BasicOperationInArr.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CalcTemp/CalcTemp.iml" filepath="$PROJECT_DIR$/CalcTemp/CalcTemp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CalcUsingSwitch/CalcUsingSwitch.iml" filepath="$PROJECT_DIR$/CalcUsingSwitch/CalcUsingSwitch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Char/Char.iml" filepath="$PROJECT_DIR$/Char/Char.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ComparisonOperators/ComparisonOperators.iml" filepath="$PROJECT_DIR$/ComparisonOperators/ComparisonOperators.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ConditionAndCycles/ConditionAndCycles.iml" filepath="$PROJECT_DIR$/ConditionAndCycles/ConditionAndCycles.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ConditionsInJava/ConditionsInJava.iml" filepath="$PROJECT_DIR$/ConditionsInJava/ConditionsInJava.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Constant/Constant.iml" filepath="$PROJECT_DIR$/Constant/Constant.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CycleForEach/CycleForEach.iml" filepath="$PROJECT_DIR$/CycleForEach/CycleForEach.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DataTypesCourse/DataTypesCourse.iml" filepath="$PROJECT_DIR$/DataTypesCourse/DataTypesCourse.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DateTime/DateTime.iml" filepath="$PROJECT_DIR$/DateTime/DateTime.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DogAtributes/DogAtributes.iml" filepath="$PROJECT_DIR$/DogAtributes/DogAtributes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DypressoinTask/DypressoinTask.iml" filepath="$PROJECT_DIR$/DypressoinTask/DypressoinTask.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ElefantsAlgo/ElefantsAlgo.iml" filepath="$PROJECT_DIR$/ElefantsAlgo/ElefantsAlgo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EnterValue/EnterValue.iml" filepath="$PROJECT_DIR$/EnterValue/EnterValue.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FirstTaskGPT/FirstTaskGPT.iml" filepath="$PROJECT_DIR$/FirstTaskGPT/FirstTaskGPT.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FloatVariables/FloatVariables.iml" filepath="$PROJECT_DIR$/FloatVariables/FloatVariables.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FunctionsAndRecursion/FunctionsAndRecursion.iml" filepath="$PROJECT_DIR$/FunctionsAndRecursion/FunctionsAndRecursion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GrookingBinarySearch/GrookingBinarySearch.iml" filepath="$PROJECT_DIR$/GrookingBinarySearch/GrookingBinarySearch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HelloWorld/HelloWorld.iml" filepath="$PROJECT_DIR$/HelloWorld/HelloWorld.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/JavaProjects.iml" filepath="$PROJECT_DIR$/.idea/JavaProjects.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LABFiveDotFour/LABFiveDotFour.iml" filepath="$PROJECT_DIR$/LABFiveDotFour/LABFiveDotFour.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LogicOperators/LogicOperators.iml" filepath="$PROJECT_DIR$/LogicOperators/LogicOperators.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MatricesInJava/MatricesInJava.iml" filepath="$PROJECT_DIR$/MatricesInJava/MatricesInJava.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Nasliduvaniaa/Nasliduvaniaa.iml" filepath="$PROJECT_DIR$/Nasliduvaniaa/Nasliduvaniaa.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OOPStart/OOPStart.iml" filepath="$PROJECT_DIR$/OOPStart/OOPStart.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OperatorProperties/OperatorProperties.iml" filepath="$PROJECT_DIR$/OperatorProperties/OperatorProperties.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Operators/Operators.iml" filepath="$PROJECT_DIR$/Operators/Operators.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PracScan/PracScan.iml" filepath="$PROJECT_DIR$/PracScan/PracScan.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PracWhile/PracWhile.iml" filepath="$PROJECT_DIR$/PracWhile/PracWhile.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Scanner/Scanner.iml" filepath="$PROJECT_DIR$/Scanner/Scanner.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ScannerPrac/ScannerPrac.iml" filepath="$PROJECT_DIR$/ScannerPrac/ScannerPrac.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ScannerPractice/ScannerPractice.iml" filepath="$PROJECT_DIR$/ScannerPractice/ScannerPractice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StatementsAndExpressions/StatementsAndExpressions.iml" filepath="$PROJECT_DIR$/StatementsAndExpressions/StatementsAndExpressions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StringsInJava/StringsInJava.iml" filepath="$PROJECT_DIR$/StringsInJava/StringsInJava.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudentS/StudentS.iml" filepath="$PROJECT_DIR$/StudentS/StudentS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TaskFromGPTIncapsulAndUspadcovanie/TaskFromGPTIncapsulAndUspadcovanie.iml" filepath="$PROJECT_DIR$/TaskFromGPTIncapsulAndUspadcovanie/TaskFromGPTIncapsulAndUspadcovanie.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TaylorSeries/TaylorSeries.iml" filepath="$PROJECT_DIR$/TaylorSeries/TaylorSeries.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TernarOperator/TernarOperator.iml" filepath="$PROJECT_DIR$/TernarOperator/TernarOperator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TypeCasting/TypeCasting.iml" filepath="$PROJECT_DIR$/TypeCasting/TypeCasting.iml" />
+      <module fileurl="file://$PROJECT_DIR$/calcCelsiumToFarengate/calcCelsiumToFarengate.iml" filepath="$PROJECT_DIR$/calcCelsiumToFarengate/calcCelsiumToFarengate.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pizhenkiMarusi/pizhenkiMarusi.iml" filepath="$PROJECT_DIR$/pizhenkiMarusi/pizhenkiMarusi.iml" />
+    </modules>
+  </component>
+</project>
